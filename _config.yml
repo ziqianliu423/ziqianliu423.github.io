@@ -1,50 +1,36 @@
-# Basic Information 
+# Basic Information
 title: Ziqian Liu
 position: Ph.D. Student
+department: School of Computing and Data Science
+department_link: https://www.cds.hku.hk/
 affiliation: The University of Hong Kong
+affiliation_link: https://www.hku.hk/
+advisor: Prof. Yiming Qiu
+advisor_link: https://yimingqiu.me/
 email: liuziqian25@gmail.com
 
 # Search Engine Optimization (SEO)
-# The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: Ziqian's academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Ziqian Liu, HKU, AI Systems, Networked Systems, Realtime Omni Model, GPU Communication, Network Observability, Cadence, Clasp, Horizon, Skyline, SIGCOMM, NSDI
+description: Ziqian Liu is a Ph.D. student in the School of Computing and Data Science at The University of Hong Kong (HKU), researching real-time omni models, GPU communication, and networking system observability.
+canonical: https://ziqianliu423.github.io/
 
-# Links 
-# If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/
-cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
+# Profile & Social Links
+google_scholar: https://scholar.google.com/citations?hl=zh-CN&user=kUf44kIAAAAJ
+github_link: https://github.com/ziqianliu423
+# Uncomment below if you want to display CV, LinkedIn, or X/Twitter links:
+# cv_link: assets/files/curriculum_vitae.pdf
+# linkedin: https://www.linkedin.com/in/your-id/
+# twitter: https://x.com/your-id
 
-# Images (e.g., your profile picture and your website's favicon) 
-# "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/me.png
+# Images
+avatar: ./assets/img/me.jpg
 favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
 
 # Footnote
-# You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
 enable_footnote: true
 
-# Auto Dark Mode
-# You may use the option to disable the automatic dark theme
-auto_dark_mode: true
-
-# Font
-# You can use this option to choose between Serif or Sans Serif fonts.
-font: "Serif" # or "Sans Serif"
-
-# Google Analytics ID
-# Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
-
-# Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
-remote_theme: yaoyao-liu/minimal-light
-
-# The following files will be removed from the generated website.
+# Build exclusions
 exclude:
   - Gemfile
   - Gemfile.lock
@@ -55,3 +41,4 @@ exclude:
   - LICENSE
   - minimal-light.gemspec
   - html_source_file/
+  - _preview/

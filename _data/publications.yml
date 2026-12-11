@@ -1,31 +1,86 @@
 main:
+  - id: "cadence"
+    direction_id: "omni"
+    direction_label: "Realtime Omni Model"
+    tag: "Cadence@arXiv26"
+    conference_short: "arXiv '26"
+    is_top_conf: false
+    title: "Cadence: Rethinking Real-Time Communication for Full-Duplex Omni-Model Interaction"
+    authors: "<strong>Ziqian Liu</strong>, Minghao Li, Zhaoyi Li, Haiping Wang, Hebin Yu, Yiming Qiu"
+    conference: "arXiv preprint <strong>arXiv:2612.16276</strong>, 2026."
+    note: "NSDI 27 One-shot Revision"
+    tldr: "An AI-native real-time communication stack coordinating model-aware uplink adaptation, network-aware inference scheduling, and generation-aware downlink playback."
+    pdf: "https://arxiv.org/pdf/2612.16276"
+    arxiv: "https://arxiv.org/abs/2612.16276"
+    image: "./assets/img/cadence.png"
+    bibtex: |
+      @article{liu2026cadence,
+        title={Cadence: Rethinking Real-Time Communication for Full-Duplex Omni-Model Interaction},
+        author={Liu, Ziqian and Li, Minghao and Li, Zhaoyi and Wang, Haiping and Yu, Hebin and Qiu, Yiming},
+        journal={arXiv preprint arXiv:2612.16276},
+        year={2026}
+      }
 
+  - id: "clasp"
+    direction_id: "gpu"
+    direction_label: "GPU Communication"
+    tag: "Clasp@arXiv26"
+    conference_short: "arXiv '26"
+    is_top_conf: false
+    title: "Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training"
+    authors: "<strong>Ziqian Liu</strong>, Xuan Zhang, Zhaoyi Li, Qihang Liu, Junhao Yang, Jingyuan Wang, Haoran Zhao, Jinzhu Wang, Hao Lu, Mingzhuo Chen, Xin Zhang, Yinben Xia, Xiang Li, Quan Wen, Zekun He, Yachen Wang, Xianneng Zou, Yibo Huang, Xin Tan, Yiming Qiu"
+    conference: "arXiv preprint <strong>arXiv:2612.14743</strong>, 2026."
+    tldr: "Transparent GPU and RDMA communication memory virtualization that reclaims over 95% of idle communication HBM and delivers up to 2.49× colocated RL throughput."
+    pdf: "https://arxiv.org/pdf/2612.14743"
+    arxiv: "https://arxiv.org/abs/2612.14743"
+    image: "./assets/img/clasp.png"
+    bibtex: |
+      @article{liu2026clasp,
+        title={Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training},
+        author={Liu, Ziqian and Zhang, Xuan and Li, Zhaoyi and Liu, Qihang and Yang, Junhao and Wang, Jingyuan and Zhao, Haoran and Wang, Jinzhu and Lu, Hao and Chen, Mingzhuo and Zhang, Xin and Xia, Yinben and Li, Xiang and Wen, Quan and He, Zekun and Wang, Yachen and Zou, Xianneng and Huang, Yibo and Tan, Xin and Qiu, Yiming},
+        journal={arXiv preprint arXiv:2612.14743},
+        year={2026}
+      }
 
-  - title: "The Model in the Middle: Toward AI-Native Real-Time Communication"
-    authors: <strong>Ziqian Liu</strong>, Minghao Li, Yiming Qiu
-    conference_short: Arxiv 26
-    conference: <strong>Arxiv</strong>, 2026.
-    pdf: https://arxiv.org/pdf/2607.25792
-    bibtex: 
-    image: ./assets/img/conflux.jpg
+  - id: "horizon"
+    direction_id: "net"
+    direction_label: "Observability & Monitoring"
+    tag: "Horizon@SIGCOMM26"
+    conference_short: "SIGCOMM '26"
+    is_top_conf: true
+    title: "Horizon: A Hyper-Edge Observability Engine for Live Streaming Networks"
+    authors: "<strong>Ziqian Liu</strong>, Daqian Ding, Rui Han, Shixian Guo, Zhendong Xie, Aifang Xu, Changqian Wang, Kefei Liu, Jialin Li, Yunming Xiao, Heming Cui, Yiming Qiu"
+    conference: "Proceedings of the ACM SIGCOMM 2026 Conference <strong>(SIGCOMM)</strong>, 2026."
+    tldr: "A production-deployed hyper-edge observability engine orchestrating 100,000+ near-user agents for continuous runtime monitoring and proactive preflight testing."
+    pdf: "https://www.comp.nus.edu.sg/~lijl/papers/horizon_sigcomm26.pdf"
+    doi: "https://doi.org/10.1145/3789240.3829153"
+    image: "./assets/img/horizon.jpg"
+    bibtex: |
+      @inproceedings{liu2026horizon,
+        title={Horizon: A Hyper-Edge Observability Engine for Live Streaming Networks},
+        author={Liu, Ziqian and Ding, Daqian and Han, Rui and Guo, Shixian and Xie, Zhendong and Xu, Aifang and Wang, Changqian and Liu, Kefei and Li, Jialin and Xiao, Yunming and Cui, Heming and Qiu, Yiming},
+        booktitle={Proceedings of the ACM SIGCOMM 2026 Conference},
+        pages={743--756},
+        year={2026}
+      }
 
-
-
-  - title: "Horizon: A Hyper-Edge Observability Engine for Live Streaming Networks"
-    authors: <strong>Ziqian Liu</strong>, Daqian Ding, Rui Han, Zhendong Xie, Aifang Xu, Changqian Wang, Kefei Liu, Jialin Li, Yunming Xiao, Heming Cui, Yiming Qiu
-    conference_short: Sigcomm 26
-    conference: ACM Special Interest Group on Data Communication <strong>(Sigcomm)</strong>, 2026.
-    pdf: 
-    bibtex: 
-    image: ./assets/img/horizon.jpg
-    notes: Accept
-
-
-  - title: "Skyline: A Cloud-Centric Internet Monitoring Engine"
-    authors: Shixian Guo*, <strong>Ziqian Liu*</strong>, Yangyang Bai, Yuan Chen, Kefei Liu, Qi Zhang, Songlin Liu, Yang Lv, Jianwei Hu, Gen Li, Zhenyang Zhong, Sisi Wen, Yongbin Dong, Feng Luo, Anjian Chen, Rui Han, Jiale Feng, Lingpei Meng, Siwan Chen, Hang Li, Shuai Xu, Juntao Zhong, Chaoran Hu, Yibo Huang, Yiming Qiu
-    conference_short: NSDI 26
-    conference: USENIX Symposium on Networked Systems Design and Implementation <strong>(NSDI)</strong>, 2026.
-    pdf: https://www.usenix.org/conference/nsdi26/presentation/guo-shixian
-    bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/skyline.jpg
-    notes: Accept
+  - id: "skyline"
+    direction_id: "net"
+    direction_label: "Observability & Monitoring"
+    tag: "Skyline@NSDI26"
+    conference_short: "NSDI '26"
+    is_top_conf: true
+    title: "Skyline: A Cloud-Centric Internet Monitoring Engine"
+    authors: "Shixian Guo*, <strong>Ziqian Liu*</strong>, Yangyang Bai, Yuan Chen, Kefei Liu, Qi Zhang, Songlin Liu, Yang Lv, Jianwei Hu, Gen Li, Zhenyang Zhong, Sisi Wen, Yongbin Dong, Feng Luo, Anjian Chen, Rui Han, Jiale Feng, Lingpei Meng, Siwan Chen, Hang Li, Shuai Xu, Juntao Zhong, Chaoran Hu, Yibo Huang, Yiming Qiu"
+    conference: "23rd USENIX Symposium on Networked Systems Design and Implementation <strong>(NSDI)</strong>, 2026."
+    tldr: "A cloud-centric Internet monitoring engine uniting bidirectional probing, flexible AS-path tracing, and per-tenant upper-layer flow metrics."
+    pdf: "https://www.usenix.org/conference/nsdi26/presentation/guo-shixian"
+    page: "https://www.usenix.org/conference/nsdi26/presentation/guo-shixian"
+    image: "./assets/img/skyline.jpg"
+    bibtex: |
+      @inproceedings{guo2026skyline,
+        title={Skyline: A Cloud-Centric Internet Monitoring Engine},
+        author={Guo, Shixian and Liu, Ziqian and Bai, Yangyang and Chen, Yuan and Liu, Kefei and Zhang, Qi and Liu, Songlin and Lv, Yang and Hu, Jianwei and Li, Gen and others},
+        booktitle={23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)},
+        year={2026}
+      }
