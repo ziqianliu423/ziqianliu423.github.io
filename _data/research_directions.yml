@@ -22,7 +22,7 @@ main:
 
   - index: "03"
     id: "net"
-    title: "Networking System Observability and Monitoring"
+    title: "Networking System Observability & Monitoring"
     description: "Cloud-centric and hyper-edge observability engines for Internet-scale traffic monitoring and low-latency live-streaming delivery networks."
     works:
       - name: "Skyline"

@@ -8,17 +8,14 @@ layout: homepage
 
 ## News
 
-- **[Dec. 2026]** OmniGym and [CloudGym](https://arxiv.org/abs/2612.19067) are accepted to **ICLR 2027**.
+- **[Dec. 2026]** **OmniGym** and [CloudGym](https://arxiv.org/abs/2612.19067) are accepted to **ICLR 2027**.
 - **[Dec. 2026]** Released preprints on [Cadence](https://arxiv.org/pdf/2612.16276) and [Clasp](https://arxiv.org/pdf/2612.14743).
-- **[May. 2026]** Horizon is accepted to **ACM SIGCOMM 2026**.
+- **[May. 2026]** **Horizon** is accepted to **ACM SIGCOMM 2026**.
 - **[Apr. 2026]** Open-sourced [EditDeck](https://github.com/Morgensonne/EditDeck), a programmatic PPT generation framework.
 - **[Feb. 2026]** Joined HKU CDS as a Ph.D. student.
-- **[Dec. 2025]** Skyline is accepted to **USENIX NSDI 2026**.
+- **[Dec. 2025]** **Skyline** is accepted to **USENIX NSDI 2026**.
 
-## Internship
-
-- **Research Intern**, Network Research Group, Microsoft Research Asia (MSRA) · Mentor: Zhixiong Niu *Jun. 2025 – Jan. 2026*
-- **Research Intern**, HPC Group, Shanghai AI Lab · Mentor: Rong Fu *Mar. 2024 – Aug. 2024*
+{% include_relative _includes/internships.md %}
 
 ## Projects
 
@@ -27,10 +24,10 @@ layout: homepage
 
 ## Awards
 
-- Student Travel Grant, USENIX NSDI *2026*
-- Full Postgraduate Scholarship, The University of Hong Kong *2026 – 2030*
-- Stars of Tomorrow, Microsoft Research Asia (MSRA) *2026*
-- CSC Scholarship (China–Canada Exchange Student) *2023*
-- First Prize Scholarship, Northwestern Polytechnical University *2022*
-- Third Prize, IEEE ICRA DJI RoboMaster AI Challenge *2022*
-- Champion, International Underwater Robot Competition *2021*
+- **Student Travel Grant**, USENIX NSDI *2026*
+- **Full Postgraduate Scholarship**, The University of Hong Kong *2026 – 2030*
+- **Stars of Tomorrow**, Microsoft Research Asia (MSRA) *2026*
+- **CSC Scholarship** (China–Canada Exchange Student) *2023*
+- **First Prize Scholarship**, Northwestern Polytechnical University *2022*
+- **Third Prize**, IEEE ICRA DJI RoboMaster AI Challenge *2022*
+- **Champion**, International Underwater Robot Competition *2021*

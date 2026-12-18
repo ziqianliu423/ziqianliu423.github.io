@@ -1,0 +1,16 @@
+main:
+  - org: "Microsoft Research Asia (MSRA)"
+    role: "Research Intern"
+    date: "Jun. 2025 – Jan. 2026"
+    group: "Network Research Group"
+    mentor: "Mentor: Zhixiong Niu"
+    logo: "./assets/img/msra_logo.svg"
+    logo_class: "logo-msra"
+
+  - org: "Shanghai AI Laboratory"
+    role: "Research Intern"
+    date: "Mar. 2024 – Aug. 2024"
+    group: "HPC Group"
+    mentor: "Mentor: Rong Fu"
+    logo: "./assets/img/shailab_logo.png"
+    logo_class: "logo-shlab"

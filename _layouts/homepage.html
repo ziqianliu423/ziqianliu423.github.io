@@ -18,7 +18,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
@@ -26,28 +26,28 @@
   </head>
 
   <body>
-    <div class="top-accent-bar" aria-hidden="true"></div>
+    <div class="top-ribbon" aria-hidden="true"></div>
 
-    <div class="container">
-      <!-- Minimal Top Navigation -->
-      <nav class="site-nav" aria-label="Primary">
-        <a class="nav-brand" href="#">{{ site.title }}</a>
+    <div class="wrap">
+      <!-- Classical Editorial Top Navigation -->
+      <nav class="nav" aria-label="Primary">
+        <span class="nav-affil">HKU &middot; Computing &amp; Data Science</span>
         <div class="nav-links">
           <a href="#research">Research</a>
-          <a href="#publications">Papers</a>
+          <a href="#papers">Papers</a>
           <a href="#news">News</a>
-          <a href="#internship">Experience</a>
+          <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
           <a href="#awards">Awards</a>
         </div>
       </nav>
 
-      <!-- Hero Profile & Bio -->
+      <!-- Hero Profile & Matted Portrait -->
       <header class="hero" id="about">
-        <div class="hero-text">
+        <div class="hero-left">
           <h1 class="hero-name">{{ site.title }}</h1>
-          <p class="hero-subtitle">
-            <span class="role-highlight">{{ site.position }}</span> &middot;
+          <p class="hero-sub">
+            <span class="role">{{ site.position }}</span> &middot;
             {% if site.department_link %}<a href="{{ site.department_link }}" target="_blank" rel="noopener">{{ site.department }}</a>{% else %}{{ site.department }}{% endif %},
             {% if site.affiliation_link %}<a href="{{ site.affiliation_link }}" target="_blank" rel="noopener">{{ site.affiliation }}</a>{% else %}{{ site.affiliation }}{% endif %}
           </p>
@@ -84,20 +84,23 @@
         </div>
 
         {% if site.avatar %}
-        <div class="hero-photo">
-          <img src="{{ site.avatar }}" alt="{{ site.title }}">
+        <div class="hero-photo-mat">
+          <div class="hero-photo">
+            <img src="{{ site.avatar }}" alt="{{ site.title }}">
+          </div>
         </div>
         {% endif %}
       </header>
 
       <!-- Main Sections -->
-      <main class="main-content" id="main-content">
+      <main id="main-content">
         {{ content }}
       </main>
 
       {% if site.enable_footnote %}
-      <footer class="site-footer">
-        <span>&copy; {{ "now" | date: "%Y" }} {{ site.title }} &middot; The University of Hong Kong</span>
+      <footer>
+        <span>&copy; {{ "now" | date: "%Y" }} {{ site.title }}</span>
+        <span>{{ site.affiliation }}</span>
       </footer>
       {% endif %}
     </div>
@@ -132,7 +135,7 @@
           }
         });
 
-        // Format [Month Year] in News into a clean two-column date layout
+        // Format [Month Year] in News into two-column date layout
         var newsSec = document.getElementById('news');
         if (newsSec) {
           newsSec.querySelectorAll('li').forEach(function (li) {
@@ -140,12 +143,11 @@
             if (firstStrong && /^\[.+\]$/.test(firstStrong.textContent.trim())) {
               var dateStr = firstStrong.textContent.trim().replace(/^\[|\]$/g, '');
               var dateCol = document.createElement('span');
-              dateCol.className = 'news-date';
+              dateCol.className = 'date-col';
               dateCol.textContent = dateStr;
               firstStrong.remove();
 
               var textCol = document.createElement('span');
-              textCol.className = 'news-text';
               textCol.innerHTML = li.innerHTML.replace(/^\s+/, '');
 
               li.innerHTML = '';
@@ -156,11 +158,18 @@
           });
         }
 
-        // Format trailing italic dates in Internship & Awards flush-right
-        ['internship', 'awards'].forEach(function (secId) {
-          var sec = document.getElementById(secId);
-          if (!sec) return;
-          sec.querySelectorAll('li').forEach(function (li) {
+        // Style Projects items as elevated white cards
+        var projSec = document.getElementById('projects');
+        if (projSec) {
+          projSec.querySelectorAll('li').forEach(function (li) {
+            li.classList.add('proj-row');
+          });
+        }
+
+        // Format trailing italic dates in Awards flush-right with dashed dividers
+        var awardsSec = document.getElementById('awards');
+        if (awardsSec) {
+          awardsSec.querySelectorAll('li').forEach(function (li) {
             var ems = li.querySelectorAll('em');
             if (ems.length > 0) {
               var lastEm = ems[ems.length - 1];
@@ -168,10 +177,9 @@
                 var yearText = lastEm.textContent.trim();
                 lastEm.remove();
                 var leftSpan = document.createElement('span');
-                leftSpan.className = 'split-left';
                 leftSpan.innerHTML = li.innerHTML.replace(/\s+$/, '');
                 var rightSpan = document.createElement('span');
-                rightSpan.className = 'split-right';
+                rightSpan.className = 'right-date';
                 rightSpan.textContent = yearText;
                 li.innerHTML = '';
                 li.className = 'split-row';
@@ -180,7 +188,7 @@
               }
             }
           });
-        });
+        }
       })();
     </script>
   </body>
