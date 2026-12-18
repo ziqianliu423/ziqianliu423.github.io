@@ -17,15 +17,6 @@ main:
     conference: "arXiv preprint <strong>arXiv:2612.14743</strong>, 2026."
     pdf: "https://arxiv.org/pdf/2612.14743"
 
-  - id: "omnigym"
-    direction_id: "omni"
-    conference_short: "ICLR '27"
-    is_top_conf: true
-    title: "OmniGym: A Closed-Loop Evaluation Framework for Full-Duplex Omni Models"
-    authors: "<strong>Ziqian Liu*</strong>, Zhaoyi Li*, Minghao Li*, Daqian Ding, Xiangrui Yang, Ruiyang Ma, Teng Ma, Yibo Huang, Yunming Xiao, Yiming Qiu"
-    conference: "The Fifteenth International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
-    pdf: ""
-
   - id: "cloudgym"
     direction_id: "agent"
     conference_short: "ICLR '27"
