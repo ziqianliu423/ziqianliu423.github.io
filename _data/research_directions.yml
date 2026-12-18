@@ -8,7 +8,7 @@ main:
         venue: "arXiv26"
         url: "https://arxiv.org/pdf/2612.16276"
       - name: "OmniGym"
-        venue: ""
+        venue: "ICLR27"
         url: ""
 
   - index: "02"

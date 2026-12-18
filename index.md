@@ -8,6 +8,7 @@ layout: homepage
 
 ## News
 
+- **[Dec. 2026]** OmniGym and [CloudGym](https://arxiv.org/abs/2612.19067) are accepted to **ICLR 2027**.
 - **[Dec. 2026]** Released preprints on [Cadence](https://arxiv.org/pdf/2612.16276) and [Clasp](https://arxiv.org/pdf/2612.14743).
 - **[May. 2026]** Horizon is accepted to **ACM SIGCOMM 2026**.
 - **[Apr. 2026]** Open-sourced [EditDeck](https://github.com/Morgensonne/EditDeck), a programmatic PPT generation framework.
