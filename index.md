@@ -22,6 +22,7 @@ layout: homepage
 
 ## Projects
 
+- **[CloudGym](https://github.com/Lmh-java/CloudGym)** — A live benchmark and evaluation framework for testing AI agents managing shared cloud infrastructure across 102 coordination cases and 19 AWS services.
 - **[EditDeck](https://github.com/Morgensonne/EditDeck)** — A programmatic presentation generation framework supporting template-based slide creation, dynamic content insertion, and export to multiple formats.
 
 ## Awards

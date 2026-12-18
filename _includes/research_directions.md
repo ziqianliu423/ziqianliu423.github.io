@@ -9,7 +9,7 @@
 <span class="research-title">{{ dir.title }}</span>
 <span class="research-sep">&mdash;</span>
 <span class="research-works">
-{% for work in dir.works %}{% if work.url and work.url != "" %}<a href="{{ work.url }}" target="_blank" rel="noopener">{{ work.name }}{% if work.venue and work.venue != "" %}@{{ work.venue }}{% endif %}</a>{% if work.status and work.status != "" %} <span class="work-status">({{ work.status }})</span>{% endif %}{% else %}<span class="work-plain">{{ work.name }}{% if work.venue and work.venue != "" %}@{{ work.venue }}{% endif %}</span>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+{% for work in dir.works %}{% if work.url and work.url != "" %}<a href="{{ work.url }}" target="_blank" rel="noopener">{{ work.name }}{% if work.venue and work.venue != "" %}@{{ work.venue }}{% endif %}</a>{% if work.status and work.status != "" %} <span class="work-status">({{ work.status }})</span>{% endif %}{% else %}<span class="work-plain">{{ work.name }}{% if work.venue and work.venue != "" %}@{{ work.venue }}{% endif %}</span>{% endif %}{% endfor %}
 </span>
 </div>
 {% if dir.description %}

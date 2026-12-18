@@ -1,7 +1,7 @@
 <section class="section" id="publications" markdown="0">
 <div class="section-head">
 <h2>Selected Papers <span class="section-subnote">(* equal contribution)</span></h2>
-<a class="view-all" href="{{ site.google_scholar }}" target="_blank" rel="noopener">View All &rarr;</a>
+<a class="view-all" href="{{ site.google_scholar }}" target="_blank" rel="noopener">View All on Google Scholar &rarr;</a>
 </div>
 <div class="paper-list">
 {% for pub in site.data.publications.main %}
@@ -18,7 +18,12 @@
 {% endif %}
 </div>
 <div class="paper-authors">{{ pub.authors }}</div>
-<div class="paper-conf">{{ pub.conference }}{% if pub.note and pub.note != "" %} <span class="paper-note">&middot; {{ pub.note }}</span>{% endif %}</div>
+<div class="paper-conf">
+{{ pub.conference }}
+{% if pub.code and pub.code != "" %}
+<a class="paper-code-link" href="{{ pub.code }}" target="_blank" rel="noopener">[Code]</a>
+{% endif %}
+</div>
 </div>
 </div>
 {% endfor %}

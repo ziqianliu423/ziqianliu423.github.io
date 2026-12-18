@@ -18,12 +18,16 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <link rel="stylesheet" href="./assets/css/custom.css">
   </head>
 
   <body>
+    <div class="top-accent-bar" aria-hidden="true"></div>
+
     <div class="container">
       <!-- Minimal Top Navigation -->
       <nav class="site-nav" aria-label="Primary">
@@ -33,6 +37,7 @@
           <a href="#publications">Papers</a>
           <a href="#news">News</a>
           <a href="#internship">Experience</a>
+          <a href="#projects">Projects</a>
           <a href="#awards">Awards</a>
         </div>
       </nav>
@@ -42,7 +47,7 @@
         <div class="hero-text">
           <h1 class="hero-name">{{ site.title }}</h1>
           <p class="hero-subtitle">
-            {{ site.position }} &middot;
+            <span class="role-highlight">{{ site.position }}</span> &middot;
             {% if site.department_link %}<a href="{{ site.department_link }}" target="_blank" rel="noopener">{{ site.department }}</a>{% else %}{{ site.department }}{% endif %},
             {% if site.affiliation_link %}<a href="{{ site.affiliation_link }}" target="_blank" rel="noopener">{{ site.affiliation }}</a>{% else %}{{ site.affiliation }}{% endif %}
           </p>
@@ -53,27 +58,27 @@
 
           <div class="hero-links">
             {% if site.email %}
-            <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+            <a href="mailto:{{ site.email }}"><i class="fa-regular fa-envelope"></i> {{ site.email }}</a>
             {% endif %}
             {% if site.google_scholar %}
             <span class="sep">/</span>
-            <a href="{{ site.google_scholar }}" target="_blank" rel="noopener">Google Scholar</a>
+            <a href="{{ site.google_scholar }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i> Google Scholar</a>
             {% endif %}
             {% if site.github_link %}
             <span class="sep">/</span>
-            <a href="{{ site.github_link }}" target="_blank" rel="noopener">GitHub</a>
+            <a href="{{ site.github_link }}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
             {% endif %}
             {% if site.cv_link %}
             <span class="sep">/</span>
-            <a href="{{ site.cv_link }}" target="_blank" rel="noopener">CV</a>
+            <a href="{{ site.cv_link }}" target="_blank" rel="noopener"><i class="ai ai-cv"></i> CV</a>
             {% endif %}
             {% if site.linkedin %}
             <span class="sep">/</span>
-            <a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="{{ site.linkedin }}" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
             {% endif %}
             {% if site.twitter %}
             <span class="sep">/</span>
-            <a href="{{ site.twitter }}" target="_blank" rel="noopener">X</a>
+            <a href="{{ site.twitter }}" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i> X</a>
             {% endif %}
           </div>
         </div>
@@ -92,7 +97,7 @@
 
       {% if site.enable_footnote %}
       <footer class="site-footer">
-        <span>&copy; {{ "now" | date: "%Y" }} {{ site.title }}</span>
+        <span>&copy; {{ "now" | date: "%Y" }} {{ site.title }} &middot; The University of Hong Kong</span>
       </footer>
       {% endif %}
     </div>
