@@ -1,27 +1,30 @@
 main:
   - index: "01"
-    id: "omni"
-    title: "Realtime Omni Model"
-    description: "End-to-end real-time communication, network-aware serving, and closed-loop evaluation frameworks for full-duplex multimodal omni models."
+    id: "ai-infra"
+    title: "AI Infrastructure and Performance Optimization"
+    description: "Cross-layer communication and runtime optimization across AI training and serving stacks, from GPU/RDMA memory virtualization for RL post-training to low-latency full-duplex model serving."
     works:
       - name: "Cadence"
         venue: "arXiv26"
         url: "https://arxiv.org/pdf/2612.16276"
-      - name: "OmniGym"
-        venue: "ICLR27"
-        url: ""
-
-  - index: "02"
-    id: "gpu"
-    title: "GPU Communication"
-    description: "High-coverage, low-overhead GPU and RDMA communication virtualization for large-scale LLM reinforcement learning and distributed training."
-    works:
       - name: "Clasp"
         venue: "arXiv26"
         url: "https://arxiv.org/pdf/2612.14743"
 
+  - index: "02"
+    id: "agent-eval"
+    title: "Agent Systems and Closed-Loop Evaluation"
+    description: "Live, closed-loop execution environments and controlled interference benchmarks for evaluating autonomous cloud agents and interactive full-duplex omni models."
+    works:
+      - name: "CloudGym"
+        venue: "ICLR27"
+        url: "https://arxiv.org/abs/2612.19067"
+      - name: "OmniGym"
+        venue: "ICLR27"
+        url: ""
+
   - index: "03"
-    id: "net"
+    id: "net-obs"
     title: "Networking System Observability and Monitoring"
     description: "Cloud-centric and hyper-edge observability engines for Internet-scale traffic monitoring and low-latency live-streaming delivery networks."
     works:
@@ -31,12 +34,3 @@ main:
       - name: "Horizon"
         venue: "SIGCOMM26"
         url: "https://www.comp.nus.edu.sg/~lijl/papers/horizon_sigcomm26.pdf"
-
-  - index: "04"
-    id: "agent"
-    title: "Agent System"
-    description: "Coordination, verification, and benchmarking of autonomous AI agents operating in live, shared cloud infrastructure."
-    works:
-      - name: "CloudGym"
-        venue: "ICLR27"
-        url: "https://arxiv.org/abs/2612.19067"
