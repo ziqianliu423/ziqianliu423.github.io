@@ -299,86 +299,55 @@ main {
 }
 
 /* ==========================================================================
-   Elevated 2x2 Architectural Matrix for Research Directions
+   Research Directions (Four Clean Stacked Rows)
    ========================================================================== */
 
-.dir-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+.dir-list {
+  display: flex;
+  flex-direction: column;
   gap: 16px;
 }
 
-.dir-panel {
-  background: var(--card);
-  border: 1px solid var(--rule);
-  border-radius: 9px;
-  padding: 18px 20px 16px;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  box-shadow: 0 2px 8px -4px rgba(24, 21, 18, 0.05);
-  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+.dir-row {
+  padding-left: 15px;
+  border-left: 2.5px solid var(--accent-border);
+  transition: border-left-color 0.18s ease;
 }
 
-.dir-panel::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 14px;
-  bottom: 14px;
-  width: 2.5px;
-  border-radius: 0 2px 2px 0;
-  background: var(--accent-border);
-  transition: background-color 0.18s ease;
-}
-
-.dir-panel:hover {
-  border-color: #D5C7BC;
-  box-shadow: 0 8px 22px -8px rgba(24, 21, 18, 0.09);
-  transform: translateY(-1px);
-}
-
-.dir-panel:hover::before {
-  background: var(--accent);
+.dir-row:hover {
+  border-left-color: var(--accent);
 }
 
 .dir-head-row {
   display: flex;
-  align-items: baseline;
-  gap: 9px;
-  margin-bottom: 6px;
-}
-
-.dir-num {
-  font-family: var(--mono);
-  font-size: 0.73rem;
-  font-weight: 600;
-  color: var(--accent);
-  letter-spacing: 0.02em;
-  flex-shrink: 0;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .dir-title {
-  margin: 0;
   font-size: 1rem;
   font-weight: 700;
   color: var(--ink);
-  line-height: 1.35;
+  line-height: 1.4;
+}
+
+.dir-sep {
+  color: #C7BEB3;
+  user-select: none;
 }
 
 .dir-desc {
-  margin: 0 0 13px;
-  font-size: 0.895rem;
+  margin: 4px 0 0;
+  font-size: 0.915rem;
   color: var(--sub);
-  line-height: 1.58;
-  flex: 1;
+  line-height: 1.6;
 }
 
 .dir-chips {
-  display: flex;
+  display: inline-flex;
   flex-wrap: wrap;
   gap: 7px;
-  margin-top: auto;
 }
 
 .b-chip {
