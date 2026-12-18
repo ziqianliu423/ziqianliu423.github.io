@@ -19,6 +19,7 @@ layout: homepage
 
 ## Projects
 
+- **[OmniGym](https://github.com/lizy3838/omnigym)** — A programmable closed-loop evaluation framework and 600-case benchmark for real-time, full-duplex audio-visual omni models, combining an event-driven user simulator with a tunable environment emulator.
 - **[CloudGym](https://github.com/Lmh-java/CloudGym)** — A live benchmark and evaluation framework for testing AI agents managing shared cloud infrastructure across 102 coordination cases and 19 AWS services.
 - **[EditDeck](https://github.com/Morgensonne/EditDeck)** — A programmatic presentation generation framework supporting template-based slide creation, dynamic content insertion, and export to multiple formats.
 
