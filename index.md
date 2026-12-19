@@ -32,3 +32,7 @@ layout: homepage
 - **First Prize Scholarship**, Northwestern Polytechnical University *2022*
 - **Third Prize**, IEEE ICRA DJI RoboMaster AI Challenge *2022*
 - **Champion**, International Underwater Robot Competition *2021*
+
+## Service
+
+- **Conference Reviewer**, IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) *2027*

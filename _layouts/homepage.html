@@ -39,6 +39,7 @@
           <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
           <a href="#awards">Awards</a>
+          <a href="#service">Service</a>
         </div>
       </nav>
 
@@ -166,10 +167,11 @@
           });
         }
 
-        // Format trailing italic dates in Awards flush-right with dashed dividers
-        var awardsSec = document.getElementById('awards');
-        if (awardsSec) {
-          awardsSec.querySelectorAll('li').forEach(function (li) {
+        // Format trailing italic dates in Awards & Service flush-right with dashed dividers
+        ['awards', 'service'].forEach(function (secId) {
+          var sec = document.getElementById(secId);
+          if (!sec) return;
+          sec.querySelectorAll('li').forEach(function (li) {
             var ems = li.querySelectorAll('em');
             if (ems.length > 0) {
               var lastEm = ems[ems.length - 1];
@@ -188,7 +190,7 @@
               }
             }
           });
-        }
+        });
       })();
     </script>
   </body>

@@ -104,8 +104,8 @@ strong, b {
 
 .nav-links {
   display: flex;
-  gap: 24px;
-  font-size: 0.89rem;
+  gap: 20px;
+  font-size: 0.885rem;
   font-weight: 500;
 }
 
